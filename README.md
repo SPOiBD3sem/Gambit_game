@@ -1,5 +1,13 @@
 # Гамбит
 
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Pygame](https://img.shields.io/badge/Pygame-2.x-2E8B57?style=for-the-badge)](https://www.pygame.org/)
+[![SQLite](https://img.shields.io/badge/SQLite-storage-003B57?style=for-the-badge&logo=sqlite&logoColor=white)](https://www.sqlite.org/)
+[![Sockets](https://img.shields.io/badge/TCP-sockets-0F766E?style=for-the-badge)](https://docs.python.org/3/library/socket.html)
+[![Radmin VPN](https://img.shields.io/badge/Radmin%20VPN-online%20play-6B46C1?style=for-the-badge)](https://www.radmin-vpn.com/ru/)
+[![PyInstaller](https://img.shields.io/badge/launcher-.exe-DE5FE9?style=for-the-badge)](https://pyinstaller.org/)
+[![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-0078D6?style=for-the-badge)](https://github.com/SPOiBD3sem/gambit_game)
+
 **«Гамбит»** — стратегическая коллекционная карточная игра (CCG) для двух игроков, выполненная в стилистике вселенной «Ведьмак». Проект разработан в рамках курсовой работы и поддерживает локальные матчи, онлайн-сражения через виртуальные частные сети (VPN), встроенный конструктор колод и сохранение игровой статистики.
 
 ---
